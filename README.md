@@ -34,6 +34,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `black-knight-sword-of-rage` | Black Knight Sword of Rage | Vinch52 3.8.5 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 | `black-knight` | Black Knight | bord 3.0 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 | `black-knight-2000` | Black Knight 2000 | UnclePaulie 2.0.2 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
+| `x-men` | X-Men | VPW 1.0 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 
 ## Other ways to play
 
