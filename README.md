@@ -40,6 +40,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `fathom` | Fathom | UnclePaulie 2.0.1 | [Batocera 42](https://archive.org/details/24-stern-2009) |
 | `harlem-globetrotters` | Harlem Globetrotters On Tour | VPW 1.0 | [Batocera 42](https://archive.org/details/24-stern-2009) |
 | `stars` | Stars | 1.2 | [Visual Pinball part 2](https://archive.org/details/visual-pinball-part-2-of-3-solid-state-table) |
+| `surf-champ` | Surf Champ | EMUnderdogs 2.0.1 | [Batocera 42](https://archive.org/details/24-stern-2009) |
 
 ## Other ways to play
 
