@@ -1,0 +1,17 @@
+Set the DIP switches to match the machine we play: 5 balls per game (DIP 31)
+and G-L-O-B-E saucer lites that keep scanning instead of advancing in order
+(DIP 14). The table's DIP menu does not work in VPX Standalone.
+
+--- a/table.vbs
++++ b/table.vbs
+@@ -581,6 +581,10 @@
+         .Run GetPlayerHWnd
+         If Err Then MsgBox Err.Description
+         On Error Goto 0
++        ' 5 balls per game (DIP 31) and G-L-O-B-E saucer lites that keep scanning
++        ' (DIP 14), as on the machine we play.
++        .Dip(3) = .Dip(3) Or &H40
++        .Dip(1) = .Dip(1) Or &H20
+     End With
+ 
+     ' Nudging
