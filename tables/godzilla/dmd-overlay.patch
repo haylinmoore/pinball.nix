@@ -1,0 +1,24 @@
+The table shows its DMD only in the separate PinMAME window, which a fullscreen
+playfield covers. Have core.vbs send the DMD to VPX Standalone's implicit
+DMD overlay instead, in the top-left corner of the playfield window.
+
+--- a/table.vbs
++++ b/table.vbs
+@@ -10,6 +10,17 @@
+ Const BallSize = 50			' Ball size must be 50
+ Const BallMass = 1			' Ball mass must be 1
+ 
++' Show the DMD on VPX Standalone's implicit DMD overlay in the playfield
++' window, since fullscreen covers the separate PinMAME window.
++Dim UseVPMDMD: UseVPMDMD = True
++Sub ImplicitDMD_Init
++	Me.X = 10
++	Me.Y = 10
++	Me.Width = 128 * 3
++	Me.Height = 32 * 3
++	Me.Visible = True
++End Sub
++
+ LoadVPM "01000000","SEGA.VBS",3.10
+ 
+ Dim DesktopMode: DesktopMode = Table1.ShowDT
