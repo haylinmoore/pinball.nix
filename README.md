@@ -38,6 +38,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `dragonfist` | Dragonfist | UnclePaulie 2.0.5 | [Batocera 42](https://archive.org/details/24-stern-2009) |
 | `mata-hari` | Mata Hari | UnclePaulie 2.0.0 | [Batocera 42](https://archive.org/details/24-stern-2009) |
 | `fathom` | Fathom | UnclePaulie 2.0.1 | [Batocera 42](https://archive.org/details/24-stern-2009) |
+| `harlem-globetrotters` | Harlem Globetrotters On Tour | VPW 1.0 | [Batocera 42](https://archive.org/details/24-stern-2009) |
 
 ## Other ways to play
 
