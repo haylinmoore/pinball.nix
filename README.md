@@ -27,6 +27,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `godzilla` | Godzilla | Marty02 2.6 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 | `cactus-canyon` | Cactus Canyon | VPW 1.1 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 | `monster-bash` | Monster Bash | Bigus 2.0 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
+| `star-trek` | Star Trek | TastyWasps 1.09 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 
 ## Other ways to play
 
