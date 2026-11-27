@@ -32,6 +32,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `eight-ball-deluxe` | Eight Ball Deluxe | bord 2.0 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 | `addams-family` | The Addams Family | g5k 2.4.41 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 | `black-knight-sword-of-rage` | Black Knight Sword of Rage | Vinch52 3.8.5 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
+| `black-knight` | Black Knight | bord 3.0 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 
 ## Other ways to play
 
