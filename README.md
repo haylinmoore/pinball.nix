@@ -25,6 +25,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `attack-from-mars` | Attack from Mars | g5k 1.3.11 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 | `medieval-madness` | Medieval Madness | VPW 1.0.1 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 | `godzilla` | Godzilla | Marty02 2.6 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
+| `cactus-canyon` | Cactus Canyon | VPW 1.1 | [Batocera 43.1](https://archive.org/details/batocera-43.1-vpinball-roms) |
 
 ## Other ways to play
 
