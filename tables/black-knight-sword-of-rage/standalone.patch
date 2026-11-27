@@ -1,0 +1,18 @@
+The script creates PinUpPlayer.PinDisplay twice at load time: once in PuPStart
+and again in the PuP DMD setup. The second Set releases the first object, and
+VPX Standalone aborts in PUPScreen::~PUPScreen() joining a thread that never
+started. Only create and initialise the display when PuPStart has not.
+
+--- a/table.vbs
++++ b/table.vbs
+@@ -6420,8 +6420,8 @@
+ 
+ 	if HasPuP Then
+ 	on error resume next
+-	Set PuPlayer = CreateObject("PinUpPlayer.PinDisplay") 
+-	PuPlayer.B2SInit "", pGameName   'use new method to startup pup with dmd via puppack
++	If Not IsObject(PuPlayer) Then Set PuPlayer = CreateObject("PinUpPlayer.PinDisplay") 
++	If Not PUPStatus Then PuPlayer.B2SInit "", pGameName   'use new method to startup pup with dmd via puppack
+ 	on error goto 0
+ 	if not IsObject(PuPlayer) then HasPuP = False
+ 	end If
