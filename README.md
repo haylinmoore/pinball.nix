@@ -45,6 +45,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `hot-doggin` | Hot Doggin' | Bigus 2.0 | [Visual Pinball part 2](https://archive.org/details/visual-pinball-part-2-of-3-solid-state-table) |
 | `full-house` | Full House | Drinkcristal 1.1.0 | [Visual Pinball part 1](https://archive.org/details/visual-pinball-part-1of-3-electro-mechanical-table) |
 | `incredible-hulk` | The Incredible Hulk | Styx 1.34 | [Visual Pinball part 2](https://archive.org/details/visual-pinball-part-2-of-3-solid-state-table) |
+| `space-cadet` | Space Cadet | JPSalas 4.3 | [VPX 10.7.3 with Space Cadet](https://archive.org/details/vpinball-x-73-space-cadet) |
 
 ## Other ways to play
 
