@@ -43,6 +43,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `surf-champ` | Surf Champ | EMUnderdogs 2.0.1 | [Batocera 42](https://archive.org/details/24-stern-2009) |
 | `who-dunnit` | WHO dunnit | ninuzzu 1.0 | [Visual Pinball part 2](https://archive.org/details/visual-pinball-part-2-of-3-solid-state-table) |
 | `hot-doggin` | Hot Doggin' | Bigus 2.0 | [Visual Pinball part 2](https://archive.org/details/visual-pinball-part-2-of-3-solid-state-table) |
+| `full-house` | Full House | Drinkcristal 1.1.0 | [Visual Pinball part 1](https://archive.org/details/visual-pinball-part-1of-3-electro-mechanical-table) |
 
 ## Other ways to play
 
