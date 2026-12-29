@@ -44,6 +44,7 @@ Name a table to skip the menu, e.g. `nix run github:haylinmoore/pinball.nix -- g
 | `who-dunnit` | WHO dunnit | ninuzzu 1.0 | [Visual Pinball part 2](https://archive.org/details/visual-pinball-part-2-of-3-solid-state-table) |
 | `hot-doggin` | Hot Doggin' | Bigus 2.0 | [Visual Pinball part 2](https://archive.org/details/visual-pinball-part-2-of-3-solid-state-table) |
 | `full-house` | Full House | Drinkcristal 1.1.0 | [Visual Pinball part 1](https://archive.org/details/visual-pinball-part-1of-3-electro-mechanical-table) |
+| `incredible-hulk` | The Incredible Hulk | Styx 1.34 | [Visual Pinball part 2](https://archive.org/details/visual-pinball-part-2-of-3-solid-state-table) |
 
 ## Other ways to play
 
